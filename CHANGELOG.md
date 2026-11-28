@@ -2,6 +2,11 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.9.2 (27-11-2026)
+
+- Opgelost: op een smaller scherm (bv. 1400x1050) vielen de eerste en laatste cijfers van de tijddisplays half weg; ze worden nu iets kleiner als het niet past
+- Tooltips gaan 5 seconden na verschijnen weer uit
+
 ## 1.9.1 (27-11-2026)
 
 - Nieuw: tijdens de fade-out (F, alleen Deck A) staat over de waveform een balkje dat leegloopt, met het knipperende woord FADING
