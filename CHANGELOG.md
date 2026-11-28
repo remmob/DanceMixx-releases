@@ -2,6 +2,11 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.9.4 (28-11-2026)
+
+- Nieuw: tempobereik ±16% (was ±8%), ook voor het opgeslagen tempo
+- De tempo-slider is breder; RESET, SAVE en KEY LOCK zijn smaller
+
 ## 1.9.3 (28-11-2026)
 
 - Nieuw: na het delen van je eigen wijzigingen staat er een paar seconden 'Gedeeld ✓' in de titelbalk
