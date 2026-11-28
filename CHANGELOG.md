@@ -2,6 +2,10 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.9.5 (29-11-2026)
+
+- Opgelost: op sommige pc's bleven de tellers soms staan en ging de afspeellijst niet door naar het volgende nummer (vooral op een smaller scherm)
+
 ## 1.9.4 (28-11-2026)
 
 - Nieuw: tempobereik ±16% (was ±8%), ook voor het opgeslagen tempo
