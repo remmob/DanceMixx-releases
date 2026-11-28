@@ -2,6 +2,10 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.9.3 (28-11-2026)
+
+- Nieuw: na het delen van je eigen wijzigingen staat er een paar seconden 'Gedeeld ✓' in de titelbalk
+
 ## 1.9.2 (27-11-2026)
 
 - Opgelost: op een smaller scherm (bv. 1400x1050) vielen de eerste en laatste cijfers van de tijddisplays half weg; ze worden nu iets kleiner als het niet past
