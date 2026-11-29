@@ -2,6 +2,10 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.10.1 (29-11-2026)
+
+- Elk nieuw nummer start op tempo 0%, tenzij er voor dat nummer een tempo is opgeslagen
+
 ## 1.10.0 (29-11-2026)
 
 - Nieuw: dansknoppen onder de zoekbalk in de Database (Alles, EW, TA, QS, SF, WW, CC, RU, S, PD, JI)
