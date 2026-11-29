@@ -2,6 +2,14 @@
 
 Alle versies, de nieuwste bovenaan. Downloaden: [Releases](https://github.com/remmob/DanceMixx-releases/releases/latest).
 
+## 1.10.0 (29-11-2026)
+
+- Nieuw: dansknoppen onder de zoekbalk in de Database (Alles, EW, TA, QS, SF, WW, CC, RU, S, PD, JI)
+- Nieuw: kolom 'Laatst gespeeld' (cyaan voor vanavond); 'Gespeeld' telt nu mee en wordt stil gedeeld met de hele school
+- Nieuw: de meest gespeelde tracks staan bovenaan, ook als je een andere dans kiest
+- Nieuw: de gedeelde muziekbibliotheek wordt vanzelf bijgewerkt zodra er niets speelt
+- Opgelost: op een scherm met grote tekstschaal viel het venster buiten het scherm
+
 ## 1.9.5 (29-11-2026)
 
 - Opgelost: op sommige pc's bleven de tellers soms staan en ging de afspeellijst niet door naar het volgende nummer (vooral op een smaller scherm)
